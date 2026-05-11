@@ -1,0 +1,10 @@
+# Allowlist: only track Stata and Python code files.
+# Everything else (data, logs, binaries) is excluded by default.
+*
+!*/
+!.gitignore
+!README.md
+!*.do
+!*.py
+*.pyc
+__pycache__/
